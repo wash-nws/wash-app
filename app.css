@@ -3,8 +3,8 @@
 @font-face{font-family:P;src:url(fonts/Bold.woff2);font-weight:700;font-display:block}
 :root{--b:#0055A5;--bd:#003E7A;--bl:#E6F0FA;--bg:#EEF2F8;--c:#fff;--t:#18212F;--m:#5B677A;--l:#DCE3EE;--r:#B3171D;--rl:#FCE9E9;--a:#8F5600;--al:#FFF3DC;--g:#1B6B34;--gl:#E4F4E8;--fs:16px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{font-size:var(--fs);background:var(--bg)}html.big{--fs:18.5px}
-body{margin:0;font:400 1rem/1.6 P,Tahoma,sans-serif;color:var(--t);direction:rtl;overflow-wrap:anywhere}
+html{font-size:var(--fs);background:var(--bg);overscroll-behavior-y:none}html.big{--fs:18.5px}
+body{margin:0;overscroll-behavior-y:none;font:400 1rem/1.6 P,Tahoma,sans-serif;color:var(--t);direction:rtl;overflow-wrap:anywhere}
 h1,h2,h3,p{margin:0}button,input,select,textarea{font:inherit;color:inherit}ol{margin:6px 0;padding-inline-start:22px}
 #app{max-width:560px;margin:0 auto;min-height:100dvh;padding-bottom:calc(140px + env(safe-area-inset-bottom))}
 header{background:var(--c);padding:calc(6px + env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid var(--l);position:sticky;top:0;z-index:5}
@@ -42,5 +42,13 @@ nav{position:fixed;inset:auto 0 0;background:var(--c);border-top:1px solid var(-
 .tl{border-inline-start:2px solid var(--l);padding-inline-start:12px;display:grid;gap:8px;font-size:.88rem}.demo{background:var(--a);color:#fff;text-align:center;font-size:.82rem;padding:3px;font-weight:500}
 .mn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mn a,.mn button{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:13px 12px;text-decoration:none;color:inherit;text-align:start;min-height:74px;display:block}.mn b{display:block;line-height:1.4}.mn span{font-size:.8rem;color:var(--m);line-height:1.4;display:block}.mn .e{background:var(--r);border-color:var(--r);color:#fff;grid-column:1/-1}.mn .e span{color:#fff}
 details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--b)}.hide{display:none!important}
+#app.mo{padding-bottom:calc(84px + env(safe-area-inset-bottom))}nav.nav4 div{grid-template-columns:repeat(4,1fr)}
+.em{display:grid;gap:9px}.em button{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:start;background:var(--c);border:1.5px solid #E7A9AB;border-radius:14px;padding:13px 14px;min-height:62px;font-weight:700;line-height:1.45}.em button span{flex:none;font-size:.8rem;color:var(--r);font-weight:700}
+.call{display:flex;width:100%;min-height:64px;align-items:center;justify-content:center;gap:10px;border-radius:14px;background:var(--g);color:#fff;font-weight:700;font-size:1.15rem;text-decoration:none;text-align:center;border:0;padding:8px 12px;line-height:1.35}.call.two{background:var(--c);color:var(--g);border:2px solid var(--g);min-height:54px;font-size:1rem}
+.ck .pill{flex:none;align-self:flex-start;margin-top:2px}.ck.in span:not(.pill):not(.m){color:var(--t,inherit);text-decoration:none}.ck.in:not(.on) span{opacity:.5}a.pl{color:inherit;text-decoration:none;display:block}a.card .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}button.li p,a.pl p{margin:2px 0}
+.brief[dir=ltr]{direction:ltr;text-align:left}.brief[dir=ltr] th,.brief[dir=ltr] td,.brief[dir=ltr] h2{text-align:left}.brief[dir=ltr] .n{text-align:center}.brief ul{margin:6px 0;padding-inline-start:20px}
+.card.ops{background:var(--b);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none}.card.ops b{font-size:1.12rem}.ax a{border-inline-start:0;align-content:start}.ax i{font-style:normal;font-size:.76rem;color:var(--m);display:block}.ax .xr b{color:var(--r)}.ax .xy b{color:var(--a)}.ax .xg b{color:var(--g)}.ax .xb b{color:var(--b)}.opsg{display:grid;gap:18px;align-items:start}.opsg section{min-width:0}.opsg h2{margin:4px 0}
+@media screen and (max-width:999px){.opsg section:nth-child(2){order:-1}}
+@media screen and (min-width:1000px){#app.wide #fab,#app.wide~#fab{left:28px;right:auto;transform:none}#app.wide{max-width:1380px}#app.wide .opsg{grid-template-columns:1.05fr 1.15fr .9fr}#app.wide .ax{grid-template-columns:repeat(3,1fr)}}
 @media print{header .top,nav,#fab,.np,.demo,#sheet,#toast{display:none!important}header{position:static;border:0}#app{max-width:none;padding:0}.card{border:0;border-bottom:1px solid #ccc;border-radius:0;padding:6px 0;break-inside:avoid}body,html{background:#fff;font-size:12px}}
 .row>.btn.sm{flex-basis:90px}.rec{font-size:1.08rem;letter-spacing:0}
